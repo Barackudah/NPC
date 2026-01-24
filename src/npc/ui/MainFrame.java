@@ -16,7 +16,7 @@ public class MainFrame extends JFrame {
 
     private final LoginPanel loginPanel;
     private final MainMenuPanel menuPanel;
-    private final RegistrationPage registrationPanel;
+    private final RegistrationPanel registrationPanel;
 
     public MainFrame() {
         service = new AppService(new CsvUserStore("C:\\NPC\\src\\npc\\Users.csv"));
@@ -29,7 +29,7 @@ public class MainFrame extends JFrame {
 
         loginPanel = new LoginPanel(service, this);
         menuPanel = new MainMenuPanel(service, this);
-        registrationPanel = new RegistrationPage(service, this);
+        registrationPanel = new RegistrationPanel(service, this);
 
         root.add(loginPanel, "login");
         root.add(menuPanel, "menu");
